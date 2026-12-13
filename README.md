@@ -1,6 +1,5 @@
 # ETS2 No Convoy Limit
 
-[![GitHub release](https://img.shields.io/github/v/release/OWNER/REPO?style=flat-square)](../../releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue?style=flat-square)](#)
 [![Game](https://img.shields.io/badge/game-Euro%20Truck%20Simulator%202-orange?style=flat-square)](#)
 
